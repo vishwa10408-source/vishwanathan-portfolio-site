@@ -2,5 +2,4 @@
 .env.*
 *.key
 *.pem
-downloads/Professional Suit Portrait Cutout.png
 .DS_Store
